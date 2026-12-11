@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- TarimCore: Pencere (form) içermeyen "mutfak" katmanı.
+       Bütün iş kuralları, hesaplamalar ve koleksiyonlar burada yaşar. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>TarimCore</RootNamespace>
+  </PropertyGroup>
+
+</Project>
