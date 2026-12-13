@@ -999,6 +999,8 @@ partial class AnaForm
         //
         // lblTalimat
         //
+        this.lblTalimat.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
         this.lblTalimat.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
         this.lblTalimat.Location = new System.Drawing.Point(18, 168);
         this.lblTalimat.Name = "lblTalimat";
