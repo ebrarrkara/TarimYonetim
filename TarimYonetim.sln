@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarimCore", "TarimCore\TarimCore.csproj", "{C35FA9EB-F657-43C4-84DF-817066E6FB25}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarimUI", "TarimUI\TarimUI.csproj", "{0F8A0789-061A-4B45-9CB1-F892E14D1321}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TarimCore", "TarimCore\TarimCore.csproj", "{C35FA9EB-F657-43C4-84DF-817066E6FB25}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
