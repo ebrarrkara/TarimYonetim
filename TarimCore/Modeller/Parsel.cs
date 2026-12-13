@@ -9,7 +9,7 @@ namespace TarimCore.Modeller;
 /// <summary>
 /// Bir tarla/bahçe parçası. İçinde: ürünü, alanı, izlenen zararlıları ve sezon defteri (kayıtlar).
 ///
-/// İki yetenek belgesi var: IRaporlanabilir (kendini raporlar) ve IUyariUretebilir (hasat kilidi vb.).
+/// İki arayüz uygular: IRaporlanabilir (kendini raporlar) ve IUyariUretebilir (hasat kilidi vb.).
 ///
 /// Koleksiyonlar:
 ///   Dictionary&lt;string, ZararliEtmen&gt; → zararlıya ADIYLA anında ulaşmak için (telefon rehberi gibi)
@@ -185,7 +185,7 @@ public class Parsel : IRaporlanabilir, IUyariUretebilir
         return _kayitlar.OfType<IlaclamaKaydi>().ToList();
     }
 
-    // ═══════════════════════ Değerlendirme (POLİMORFİZMİN KALBİ) ═══════════════════════
+    // ═══════════════════════ Değerlendirme (polimorfik karar) ═══════════════════════
 
     /// <summary>
     /// Parseldeki bütün zararlıları verilen tarihe göre değerlendirir.

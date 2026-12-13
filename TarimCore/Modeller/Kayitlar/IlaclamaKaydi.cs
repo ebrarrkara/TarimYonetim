@@ -4,7 +4,7 @@ namespace TarimCore.Modeller.Kayitlar;
 
 /// <summary>
 /// Yapılmış bir ilaçlama. İki önemli işi var:
-/// 1) MALİYET: Bu ilaçlamanın parası (IMaliyetli yetenek belgesi).
+/// 1) MALİYET: Bu ilaçlamanın parası (IMaliyetli arayüzü).
 /// 2) GIDA GÜVENLİĞİ: İlaç kutusunun etiketindeki "son ilaçlama ile hasat arası süre"
 ///    dolmadan hasada izin verilmez. Bu süreyi çiftçi ETİKETTEN girer.
 ///

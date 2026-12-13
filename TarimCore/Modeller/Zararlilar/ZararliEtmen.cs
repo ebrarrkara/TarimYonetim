@@ -3,7 +3,7 @@ using TarimCore.Modeller.Kayitlar;
 namespace TarimCore.Modeller.Zararlilar;
 
 /// <summary>
-/// ═══ PROJENİN EN ÖNEMLİ SINIFI ═══
+/// ═══ Bütün zararlı ve hastalıkların temel sınıfı ═══
 /// ABSTRACT TEMEL SINIF: "Ürüne zarar veren etmen" (böcek ya da hastalık).
 ///
 /// "Zararlı" bir kavramdır; tarlada "genel bir zararlı" görmezsiniz, hep belirli bir tür görürsünüz

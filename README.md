@@ -46,7 +46,7 @@ Nesneye yönelik tasarımın merkezi `ZararliEtmen` soyut sınıfıdır. `Parsel
 - Anadolu Üniversitesi AÖF, *Entomoloji* (Ünite 8) ve *Fitopatoloji* (Ünite 1) ders kitapları
 - Tarım ve Orman Bakanlığı, *Bağ Entegre Mücadele Teknik Talimatı* (2022)
 
-Kararlar eğitim amaçlıdır; gerçek ilaçlamada ilaç etiketi ve il/ilçe tarım müdürlüğünün önerileri esas alınmalıdır.
+Kararlar bilgilendirme amaçlıdır; gerçek ilaçlamada ilaç etiketi ve il/ilçe tarım müdürlüğünün önerileri esas alınmalıdır.
 
 ## Geliştirenler
 

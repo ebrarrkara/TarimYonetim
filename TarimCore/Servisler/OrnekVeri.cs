@@ -1,7 +1,7 @@
 namespace TarimCore.Servisler;
 
 /// <summary>
-/// Deneme ve sunum için ÖRNEK bir işletme üretir.
+/// Programı denemek için ÖRNEK bir işletme üretir.
 /// ⚠ Hava değerleri GERÇEK ÖLÇÜM DEĞİLDİR: mevsime uygun, tekrarlanabilir yapay sayılardır.
 /// Sayımlar ve ilaçlamalar da örnek amaçlıdır. İlaç adları gerçek bir ticari ürünü temsil etmez.
 ///
@@ -34,7 +34,7 @@ public static class OrnekVeri
         // Zeytin (sofralık): %1,5 → eşiğin (%2) %70'ini geçti → TAKİPTE KAL
         isletme.SayimEkle("Zeytinlik", "Zeytin sineği", new DateTime(2026, 6, 25), 200, 3);
 
-        // Buğday: sayım çok eski (40 gün önce) → VERİ YETERSİZ
+        // Buğday: sayım çok eski (41 gün önce) → VERİ YETERSİZ
         isletme.SayimEkle("Aşağı Tarla", "Kımıl", new DateTime(2026, 5, 20), 10, 40);
 
         // Elma: kara lekeye karşı eski bir ilaçlama (hasat kilidi çoktan açıldı) → maliyete yansır
