@@ -43,6 +43,8 @@ public partial class AnaForm : Form
         mnuAc.Click += mnuAc_Click;
         mnuKaydet.Click += mnuKaydet_Click;
         mnuCikis.Click += mnuCikis_Click;
+        Shown += AnaForm_Shown;
+        tabControl.SelectedIndexChanged += tabControl_SelectedIndexChanged;
 
         OrnekVeriyiAta();
         ComboDoldur(cmbUrun, UrunFabrikasi.UrunAdlari());
@@ -155,6 +157,36 @@ public partial class AnaForm : Form
             $"{_isletme.Ad} | {_isletme.ParselSayisi} parsel | {_isletme.HavaKayitlari().Count} günlük hava kaydı | " +
             $"Toplam ilaçlama maliyeti: {_isletme.ToplamMaliyet().ToString("N2", TurkceCulture)} TL";
         Text = $"İlaçlamalı mıyım? — {_isletme.Ad}";
+    }
+
+    // Tablo ilk göründüğünde Windows ilk satırı kendiliğinden seçer; tıklanmadan silme olmasın diye seçimi kaldırır.
+    private void TabloSecimleriniTemizle()
+    {
+        dgvParseller.ClearSelection();
+        dgvParseller.CurrentCell = null;
+        dgvHava.ClearSelection();
+        dgvHava.CurrentCell = null;
+        dgvKayitlar.ClearSelection();
+        dgvKayitlar.CurrentCell = null;
+    }
+
+    // İşletme değişince önceki işletmeye ait karar, uyarı ve rapor ekranda kalmasın.
+    private void SonuclariTemizle()
+    {
+        dgvKararlar.Rows.Clear();
+        txtKararDetay.Clear();
+        lstUyarilar.Items.Clear();
+        txtRapor.Clear();
+    }
+
+    private void AnaForm_Shown(object sender, EventArgs e)
+    {
+        TabloSecimleriniTemizle();
+    }
+
+    private void tabControl_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        TabloSecimleriniTemizle();
     }
 
     private void SayimParselSeciminiYenile()
@@ -414,12 +446,20 @@ public partial class AnaForm : Form
 
     private void mnuYeni_Click(object sender, EventArgs e)
     {
-        Calistir(() => _isletme = new Isletme("Yeni İşletme"), "Yeni işletme oluşturuldu.");
+        Calistir(() =>
+        {
+            _isletme = new Isletme("Yeni İşletme");
+            SonuclariTemizle();
+        }, "Yeni işletme oluşturuldu.");
     }
 
     private void mnuOrnek_Click(object sender, EventArgs e)
     {
-        Calistir(OrnekVeriyiAta, "Örnek veri yüklendi.");
+        Calistir(() =>
+        {
+            OrnekVeriyiAta();
+            SonuclariTemizle();
+        }, "Örnek veri yüklendi.");
     }
 
     private void mnuAc_Click(object sender, EventArgs e)
@@ -428,7 +468,11 @@ public partial class AnaForm : Form
         dialog.Filter = "İşletme dosyası (*.json)|*.json";
         if (dialog.ShowDialog(this) == DialogResult.OK)
         {
-            Calistir(() => _isletme = Isletme.Yukle(dialog.FileName), "İşletme yüklendi.");
+            Calistir(() =>
+            {
+                _isletme = Isletme.Yukle(dialog.FileName);
+                SonuclariTemizle();
+            }, "İşletme yüklendi.");
         }
     }
 

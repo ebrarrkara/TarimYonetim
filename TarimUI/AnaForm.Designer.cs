@@ -947,7 +947,7 @@ partial class AnaForm
         //
         // nudIncelenen
         //
-        this.nudIncelenen.Location = new System.Drawing.Point(96, 62);
+        this.nudIncelenen.Location = new System.Drawing.Point(270, 62);
         this.nudIncelenen.Maximum = new decimal(new int[] {
             1000000,
             0,
@@ -960,7 +960,7 @@ partial class AnaForm
         // lblBulunan
         //
         this.lblBulunan.AutoSize = true;
-        this.lblBulunan.Location = new System.Drawing.Point(232, 66);
+        this.lblBulunan.Location = new System.Drawing.Point(18, 100);
         this.lblBulunan.Name = "lblBulunan";
         this.lblBulunan.Size = new System.Drawing.Size(55, 15);
         this.lblBulunan.TabIndex = 8;
@@ -968,7 +968,7 @@ partial class AnaForm
         //
         // nudBulunan
         //
-        this.nudBulunan.Location = new System.Drawing.Point(296, 62);
+        this.nudBulunan.Location = new System.Drawing.Point(270, 96);
         this.nudBulunan.Maximum = new decimal(new int[] {
             1000000,
             0,
@@ -980,7 +980,7 @@ partial class AnaForm
         //
         // btnSayimEkle
         //
-        this.btnSayimEkle.Location = new System.Drawing.Point(430, 59);
+        this.btnSayimEkle.Location = new System.Drawing.Point(400, 93);
         this.btnSayimEkle.Name = "btnSayimEkle";
         this.btnSayimEkle.Size = new System.Drawing.Size(150, 29);
         this.btnSayimEkle.TabIndex = 10;
@@ -991,7 +991,7 @@ partial class AnaForm
         //
         this.lblTalimatBaslik.AutoSize = true;
         this.lblTalimatBaslik.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
-        this.lblTalimatBaslik.Location = new System.Drawing.Point(18, 112);
+        this.lblTalimatBaslik.Location = new System.Drawing.Point(18, 142);
         this.lblTalimatBaslik.Name = "lblTalimatBaslik";
         this.lblTalimatBaslik.Size = new System.Drawing.Size(88, 15);
         this.lblTalimatBaslik.TabIndex = 11;
@@ -1000,7 +1000,7 @@ partial class AnaForm
         // lblTalimat
         //
         this.lblTalimat.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-        this.lblTalimat.Location = new System.Drawing.Point(18, 138);
+        this.lblTalimat.Location = new System.Drawing.Point(18, 168);
         this.lblTalimat.Name = "lblTalimat";
         this.lblTalimat.Padding = new System.Windows.Forms.Padding(8);
         this.lblTalimat.Size = new System.Drawing.Size(980, 96);
@@ -1011,7 +1011,7 @@ partial class AnaForm
         // lblBirim
         //
         this.lblBirim.AutoSize = true;
-        this.lblBirim.Location = new System.Drawing.Point(18, 250);
+        this.lblBirim.Location = new System.Drawing.Point(18, 280);
         this.lblBirim.Name = "lblBirim";
         this.lblBirim.Size = new System.Drawing.Size(198, 15);
         this.lblBirim.TabIndex = 13;
@@ -1362,8 +1362,7 @@ partial class AnaForm
         //
         // lblRenkler
         //
-        this.lblRenkler.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)
-            | System.Windows.Forms.AnchorStyles.Right)));
+        this.lblRenkler.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
         this.lblRenkler.AutoSize = true;
         this.lblRenkler.Location = new System.Drawing.Point(18, 430);
         this.lblRenkler.Name = "lblRenkler";
@@ -1373,8 +1372,8 @@ partial class AnaForm
         //
         // txtKararDetay
         //
-        this.txtKararDetay.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
-            | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
+        this.txtKararDetay.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
         this.txtKararDetay.Font = new System.Drawing.Font("Consolas", 10F);
         this.txtKararDetay.Location = new System.Drawing.Point(18, 456);
         this.txtKararDetay.Multiline = true;
@@ -1421,10 +1420,11 @@ partial class AnaForm
         //
         // lstUyarilar
         //
-        this.lstUyarilar.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
-            | System.Windows.Forms.AnchorStyles.Left) | System.Windows.Forms.AnchorStyles.Right)));
+        this.lstUyarilar.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)));
         this.lstUyarilar.FormattingEnabled = true;
         this.lstUyarilar.ItemHeight = 15;
+        this.lstUyarilar.HorizontalScrollbar = true;
         this.lstUyarilar.Location = new System.Drawing.Point(18, 60);
         this.lstUyarilar.Name = "lstUyarilar";
         this.lstUyarilar.Size = new System.Drawing.Size(360, 529);
